@@ -1,7 +1,7 @@
 <template>
   <div class="bg-[#1C4654] grid gap-8 grid-cols-2 content-around">
     <span class="place-self-end h-screen">
-      <img src="~/assets/img/dorfet24.png" class="h-4/5" />
+      <img src="/img/dorfet24.png" class="h-4/5" />
     </span>
     <span class="place-self-start self-center">
       <p class="text-white text-2xl mb-2">Noch</p>
