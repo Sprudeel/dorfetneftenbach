@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .countdown-number {
+    @apply text-6xl font-bold text-[#E53A5A];
+  }
+  .countdown-text {
+    @apply text-white text-3xl;
+  }
+}
