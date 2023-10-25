@@ -27,11 +27,13 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
+      - name: LS
+        run: ls -la
       - name: Upload to Static Hosting via FTP
         uses: airvzxf/ftp-deployment-action@latest
         with:
           server: ${{ secrets.DEV_FTP_SERVER }}
           user: ${{ secrets.DEV_FTP_USERNAME }}
           password: ${{ secrets.DEV_FTP_PASSWORD }}
-          local_dir: "./.output/public"
+          local_dir: "/.output/public"
           delete: "true"
