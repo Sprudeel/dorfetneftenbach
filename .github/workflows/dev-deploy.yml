@@ -1,4 +1,4 @@
-name: Deploy Nuxt site to Pages
+name: Deploy to Development Server
 
 on:
   push:
@@ -19,7 +19,7 @@ jobs:
       - name: Install dependencies
         run: npm install
       - name: Static HTML export with Nuxt
-        run: npx nuxi generate
+        run: npm run build
 
   # TODO: Add a step to run tests
 
