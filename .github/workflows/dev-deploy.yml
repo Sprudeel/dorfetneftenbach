@@ -19,14 +19,14 @@ jobs:
       - name: Install dependencies
         run: npm install
       - name: Static HTML export with Nuxt
-        run: npm run build
+        run: npm run generate .output/
       - name: Upload to Static Hosting via FTP
         uses: airvzxf/ftp-deployment-action@latest
         with:
           server: ${{ secrets.DEV_FTP_SERVER }}
           user: ${{ secrets.DEV_FTP_USERNAME }}
           password: ${{ secrets.DEV_FTP_PASSWORD }}
-          local_dir: "./.output/public"
+          local_dir: "./.output/.output/public"
           delete: "true"
 
   # TODO: Add a step to run tests
