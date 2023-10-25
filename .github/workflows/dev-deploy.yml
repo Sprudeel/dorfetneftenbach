@@ -27,6 +27,6 @@ jobs:
           username: ${{ secrets.DEV_FTP_USERNAME }}
           password: ${{ secrets.DEV_FTP_PASSWORD }}
           dangerous-clean-slate: "true"
-          local-dir: "./.output/.output/public"
+          local-dir: "./.output/.output/public/"
 
   # TODO: Add a step to run tests
