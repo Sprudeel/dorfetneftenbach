@@ -1,27 +1,29 @@
 <template>
-  <div class="bg-[#1C4654] grid gap-8 grid-cols-2 content-around">
-    <span class="place-self-end h-screen">
-      <img src="/img/dorfet24.png" class="h-4/5" />
-    </span>
-    <span class="place-self-start self-center">
-      <p class="text-white text-2xl mb-2">Noch</p>
-      <p class="my-8">
-        <span class="countdown-number"> {{ days }} </span>
-        <span class="countdown-text"> Tage </span>
-      </p>
-      <p class="my-8">
-        <span class="countdown-number"> {{ hours }} </span>
-        <span class="countdown-text"> Stunden </span>
-      </p>
-      <p class="my-8">
-        <span class="countdown-number"> {{ minutes }} </span>
-        <span class="countdown-text"> Minuten </span>
-      </p>
-      <p class="my-8">
-        <span class="countdown-number"> {{ seconds }} </span>
-        <span class="countdown-text"> Sekunden </span>
-      </p>
-    </span>
+  <div class="flex justify-center bg-[#1C4654] h-screen">
+    <div class="flex gap-8">
+      <span class="self-center basis-2/4">
+        <img src="/img/dorfet24.png" class="max-w-1/2" />
+      </span>
+      <span class="self-center">
+        <p class="text-white text-2xl mb-2">Noch</p>
+        <p class="my-8">
+          <span class="countdown-number"> {{ days }} </span>
+          <span class="countdown-text"> Tage </span>
+        </p>
+        <p class="my-8">
+          <span class="countdown-number"> {{ hours }} </span>
+          <span class="countdown-text"> Stunden </span>
+        </p>
+        <p class="my-8">
+          <span class="countdown-number"> {{ minutes }} </span>
+          <span class="countdown-text"> Minuten </span>
+        </p>
+        <p class="my-8">
+          <span class="countdown-number"> {{ seconds }} </span>
+          <span class="countdown-text"> Sekunden </span>
+        </p>
+      </span>
+    </div>
   </div>
 </template>
 
