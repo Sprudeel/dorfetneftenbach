@@ -3,6 +3,8 @@ name: Deploy to Development Server
 on:
   push:
     branches: ["develop"]
+    paths:
+      - ".output/**"
 
   workflow_dispatch:
 
