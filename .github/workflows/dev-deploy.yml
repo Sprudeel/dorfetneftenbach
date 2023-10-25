@@ -33,5 +33,5 @@ jobs:
           server: ${{ secrets.DEV_FTP_SERVER }}
           user: ${{ secrets.DEV_FTP_USERNAME }}
           password: ${{ secrets.DEV_FTP_PASSWORD }}
-          local_dir: ".output/public"
+          local_dir: "./.output/public"
           delete: "true"
