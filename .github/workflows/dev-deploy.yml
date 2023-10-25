@@ -23,7 +23,7 @@ jobs:
       - name: Static HTML export with Nuxt
         run: npm run generate .output/
       - name: Check Dir
-        run: ls -la .output/.output/public/
+        run: ls -la
       - name: Upload to Static Hosting via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
