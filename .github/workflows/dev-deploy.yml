@@ -22,7 +22,7 @@ jobs:
         run: npm run generate .output/
       - name: Upload to Static Hosting via FTP
         uses: airvzxf/ftp-deployment-action@latest
-         with:
+        with:
           server: ${{ secrets.DEV_FTP_SERVER }}
           user: ${{ secrets.DEV_FTP_USERNAME }}
           password: ${{ secrets.DEV_FTP_PASSWORD }}
