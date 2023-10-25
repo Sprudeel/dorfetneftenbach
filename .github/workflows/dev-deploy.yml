@@ -10,7 +10,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: 🚚 Checkout
+        uses: actions/checkout@v4
         with:
           sparse-checkout: .
       - name: Setup Node
@@ -21,6 +22,8 @@ jobs:
         run: npm install
       - name: Static HTML export with Nuxt
         run: npm run generate .output/
+      - name: Check Dir
+        run: ls -la .output/.output/public/
       - name: Upload to Static Hosting via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
