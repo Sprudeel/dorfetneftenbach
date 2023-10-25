@@ -15,7 +15,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v3
         with:
-          node-version: "16"
+          node-version: "18"
       - name: Install dependencies
         run: npm install
       - name: Static HTML export with Nuxt
@@ -33,5 +33,5 @@ jobs:
           server: ${{ secrets.DEV_FTP_SERVER }}
           user: ${{ secrets.DEV_FTP_USERNAME }}
           password: ${{ secrets.DEV_FTP_PASSWORD }}
-          local_dir: "./output/public/"
+          local_dir: "./output/public"
           delete: "true"
