@@ -1,10 +1,10 @@
 <template>
   <div class="flex justify-center bg-[#1C4654] h-screen">
     <div class="flex gap-8">
-      <span class="self-center basis-2/4">
-        <img src="/img/dorfet24.png" class="max-w-1/2" />
+      <span class="self-center w-2/4">
+        <img src="/img/dorfet24.png" class="" />
       </span>
-      <span class="self-center">
+      <span class="self-center w-1/3">
         <p class="text-white text-2xl mb-2">Noch</p>
         <p class="my-8">
           <span class="countdown-number"> {{ days }} </span>
