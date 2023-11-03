@@ -9,4 +9,40 @@
   .countdown-text {
     @apply text-white text-3xl;
   }
+  .nav__link {
+    @apply text-white text-lg font-medium hover-underline-animation z-10;
+  }
+}
+
+.text-white {
+  color: #fff;
+}
+
+.hover-underline-animation {
+  position: relative;
+  z-index: 1;
+}
+
+.hover-underline-animation::after {
+  content: "";
+  position: absolute;
+  width: 110%;
+  transform: scaleX(0);
+  z-index: -1;
+  height: 15px;
+  bottom: 5px;
+  left: -3px;
+  background-color: #c22b46;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+.hover-underline-animation:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+  z-index: -1;
+}
+
+.nav__link__mobile {
+  @apply text-white text-3xl font-medium;
 }
