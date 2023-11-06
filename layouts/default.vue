@@ -1,4 +1,8 @@
 <template>
+  <!-- Hintergrund, falls Bildschirm sehr breit ist -->
+  <div class="absolute top-0 left-0 h-screen w-screen bg-secondary -z-10"></div>
+
+  <!-- Navigationsleiste -->
   <nav
     class="flex align-middle justify-between bg-primary p-4 md:px-8 items-center drop-shadow-xl"
   >
@@ -14,13 +18,15 @@
     </span>
     <ul class="md:flex hidden gap-12">
       <li class="nav__link"><NuxtLink to="/dorfet24">Dorfet 2024</NuxtLink></li>
-      <li class="nav__link"><NuxtLink to="/dorfet24">Vorstand</NuxtLink></li>
-      <li class="nav__link"><NuxtLink to="/dorfet24">Galerie</NuxtLink></li>
+      <li class="nav__link"><NuxtLink to="/vorstand">Vorstand</NuxtLink></li>
+      <li class="nav__link"><NuxtLink to="/galerie">Galerie</NuxtLink></li>
       <li class="nav__link">
-        <NuxtLink to="/dorfet24">Downloadbereich</NuxtLink>
+        <NuxtLink to="/downloadbereich">Downloadbereich</NuxtLink>
       </li>
     </ul>
   </nav>
+
+  <!-- Mobile Hamburger Menu -->
   <span
     v-if="showMenu"
     class="absolute top-0 grid place-items-center min-h-full min-w-full overflow-clip"
@@ -44,23 +50,36 @@
         >
       </li>
       <li class="nav__link__mobile">
-        <NuxtLink to="/dorfet24" @click="showMenu = !showMenu"
+        <NuxtLink to="/vorstand" @click="showMenu = !showMenu"
           >Vorstand</NuxtLink
         >
       </li>
       <li class="nav__link__mobile">
-        <NuxtLink to="/dorfet24" @click="showMenu = !showMenu"
-          >Galerie</NuxtLink
-        >
+        <NuxtLink to="/galerie" @click="showMenu = !showMenu">Galerie</NuxtLink>
       </li>
       <li class="nav__link__mobile">
-        <NuxtLink to="/dorfet24" @click="showMenu = !showMenu"
+        <NuxtLink to="/downloadbereich" @click="showMenu = !showMenu"
           >Downloadbereich</NuxtLink
         >
       </li>
     </ul>
   </span>
+
+  <!-- Content -->
   <slot />
+
+  <!-- Sponsor Section -->
+  <div class="bg-secondary w-full">
+    <span class="flex flex-wrap justify-center p-4 gap-8 items-center">
+      <img src="/img/okdorfet.svg" class="h-32" alt="" />
+      <span class="text-3xl osm:text-2xl font-semibold"
+        >Verein OK Dorfet Neftenbach</span
+      >
+    </span>
+    <!-- <span class="flex justify-center text-2xl osm:text-lg"
+      >mit der Unterstützung von</span
+    > -->
+  </div>
 </template>
 
 <script setup lang="ts">

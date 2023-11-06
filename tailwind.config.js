@@ -26,9 +26,10 @@ export default {
       primary: "#1C4654",
       secondary: "#C2B49A",
       accent: "#E53A5A",
+      white: "#FFFFFF",
     },
     fontFamily: {
-      sans: ["Avenir Next Condensed", "sans-serif"],
+      sans: ["Avenir Next Condensed"],
     },
   },
   plugins: [],

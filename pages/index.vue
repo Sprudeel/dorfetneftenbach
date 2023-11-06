@@ -48,22 +48,20 @@
       </div>
     </span>
   </div>
-
-  <!-- Sponsor Section -->
-  <div class="bg-secondary w-full h-screen">
-    <span class="flex flex-wrap justify-center p-4 gap-8 items-center">
-      <img src="/img/okdorfet.svg" class="h-32" alt="" />
-      <span class="text-3xl osm:text-2xl font-semibold"
-        >Verein OK Dorfet Neftenbach</span
-      >
-    </span>
-    <span class="flex justify-center text-2xl osm:text-lg"
-      >mit der Unterstützung von</span
-    >
-  </div>
 </template>
 
 <script setup>
+  useHead({
+    title: "Dorfet Neftenbach 2024",
+    meta: [
+      {
+        name: "description",
+        content:
+          "Die Dorfet Neftenbach geht in die nächste Runde. Vom 24. bis 26. Mai 2024 lassen wir die Feststimmung steigen!",
+      },
+    ],
+  });
+
   var days = ref("...");
   var hours = ref("...");
   var minutes = ref("...");
