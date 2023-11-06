@@ -29,7 +29,7 @@
   <!-- Mobile Hamburger Menu -->
   <span
     v-if="showMenu"
-    class="absolute top-0 grid place-items-center min-h-full min-w-full overflow-clip"
+    class="top-0 fixed grid place-items-center min-h-full min-w-full"
   >
     <Icon
       v-if="showMenu"

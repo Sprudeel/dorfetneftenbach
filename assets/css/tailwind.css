@@ -43,6 +43,22 @@
   z-index: -1;
 }
 
+@media (min-width: 768px) {
+  .router-link-active::after {
+    content: "";
+    position: absolute;
+    width: 110%;
+    transform: scaleX(1);
+    z-index: -1;
+    height: 15px;
+    bottom: 5px;
+    left: -3px;
+    background-color: #c22b46;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+  }
+}
+
 .nav__link__mobile {
   @apply text-white text-3xl font-medium;
 }
