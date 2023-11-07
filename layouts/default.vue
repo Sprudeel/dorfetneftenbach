@@ -6,7 +6,9 @@
   <nav
     class="flex align-middle justify-between bg-primary p-4 md:px-8 items-center drop-shadow-xl"
   >
-    <NuxtLink to="/"><img src="/img/nefti_rockt.svg" class="h-12" /></NuxtLink>
+    <NuxtLink to="/" class="no-pseudo"
+      ><img src="/img/nefti_rockt.svg" class="h-12"
+    /></NuxtLink>
     <span class="md:hidden block">
       <Icon
         v-if="!showMenu"
@@ -106,5 +108,8 @@
 
   .animate-reverse {
     animation: swoosh 2s reverse forwards;
+  }
+  .no-pseudo::after {
+    content: none;
   }
 </style>
