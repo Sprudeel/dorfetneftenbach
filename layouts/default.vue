@@ -20,7 +20,7 @@
     </span>
     <ul class="md:flex hidden gap-12">
       <li class="nav__link"><NuxtLink to="/dorfet24">Dorfet 2024</NuxtLink></li>
-      <li class="nav__link"><NuxtLink to="/vorstand">Vorstand</NuxtLink></li>
+      <li class="nav__link"><NuxtLink to="/vorstand">OK</NuxtLink></li>
       <li class="nav__link"><NuxtLink to="/galerie">Galerie</NuxtLink></li>
       <li class="nav__link">
         <NuxtLink to="/downloadbereich">Downloadbereich</NuxtLink>
