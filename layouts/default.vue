@@ -52,9 +52,7 @@
         >
       </li>
       <li class="nav__link__mobile">
-        <NuxtLink to="/vorstand" @click="showMenu = !showMenu"
-          >Vorstand</NuxtLink
-        >
+        <NuxtLink to="/vorstand" @click="showMenu = !showMenu">OK</NuxtLink>
       </li>
       <li class="nav__link__mobile">
         <NuxtLink to="/galerie" @click="showMenu = !showMenu">Galerie</NuxtLink>
