@@ -14,6 +14,19 @@
         link="Angaben Festprogramm.pdf"
       />
     </div>
+    <p class="text-3xl mx-4 my-2">Formulare cup&more</p>
+    <div class="mx-8 lg:mx-16 flex items-center osm:flex-col flex-wrap gap-2">
+      <DownloadItem
+        title="Sortiment cup&more"
+        description="Das ganze Sortiment von cup&more"
+        link="Sortiment Cup and More.pdf"
+      />
+      <DownloadItem
+        title="provisorisches Bestellformulare cup&more"
+        description="Formular für die provisorische Bestellung der cup&more Artikel"
+        link="Formular Cup and More.pdf"
+      />
+    </div>
   </div>
 </template>
 
