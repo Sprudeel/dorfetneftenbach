@@ -1,7 +1,4 @@
 <template>
-  <!-- Hintergrund, falls Bildschirm sehr breit ist -->
-  <div class="absolute top-0 left-0 h-screen w-screen bg-secondary -z-10"></div>
-
   <!-- Navigationsleiste -->
   <nav
     class="flex align-middle justify-between bg-primary p-4 md:px-8 items-center drop-shadow-xl"
@@ -67,7 +64,6 @@
 
   <!-- Content -->
   <slot />
-
   <!-- Sponsor Section -->
   <div class="bg-secondary w-full">
     <span class="flex flex-wrap justify-center p-4 gap-8 items-center">
