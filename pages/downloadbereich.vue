@@ -1,5 +1,5 @@
 <template>
-  <div class="p-4 h-screen bg-secondary">
+  <div class="p-4 bg-secondary">
     <p class="text-4xl font-semibold my-4">Downloadbereich</p>
     <p class="text-3xl mx-4 my-2">Anmeldeformulare</p>
     <div class="mx-8 lg:mx-16 flex items-center osm:flex-col flex-wrap gap-2">

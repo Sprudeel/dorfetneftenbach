@@ -162,6 +162,11 @@
         <Sponsor name="Neftiquilter" img="Neftiquilter-Logo.png" link=" " />
         <Sponsor name="NikHäne" img="NikHäne.png" link="https://nikhaene.ch/" />
         <Sponsor
+          name="PBC World"
+          img="PBC.png"
+          link="https://shop.pbcworldag.ch/"
+        />
+        <Sponsor
           name="roth gerüste"
           img="rothgerüste.png"
           link="https://www.rothgerueste.ch/"
