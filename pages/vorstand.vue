@@ -1,5 +1,5 @@
 <template>
-  <div class="bg-secondary">
+  <div class="bg-secondary px-16">
     <h1 class="text-3xl font-bold pt-8 ml-6">
       Das Organisationskomitee der Dorfet Neftenbach
     </h1>

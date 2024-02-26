@@ -65,9 +65,9 @@
   <!-- Content -->
   <slot />
   <!-- Sponsor Section -->
-  <div class="bg-secondary pb-16">
+  <div class="bg-secondary pb-16 px-16">
     <span class="flex flex-wrap justify-center p-4 gap-8 items-center">
-      <img src="/img/okdorfet.svg" class="h-32" alt="" />
+      <img src="/img/okdorfet.svg" class="h-44" alt="" />
       <span class="text-3xl osm:text-2xl font-semibold"
         >Verein OK Dorfet Neftenbach</span
       >
@@ -75,11 +75,13 @@
     <span class="flex justify-center text-2xl osm:text-lg mb-4"
       >mit der Unterstützung von</span
     >
-    <span class="flex justify-center font-bold text-2xl osm:text-lg mb-8"
-      >Hauptsponsoren</span
-    >
+    <span class="">
+      <span class="flex justify-center font-bold text-5xl osm:text-lg mb-8"
+        >Hauptsponsoren</span
+      >
+    </span>
     <span class="m-8">
-      <span class="flex justify-center flex-wrap gap-8 items-center">
+      <span class="flex justify-center flex-wrap gap-8 items-center mb-8">
         <MainSponsor
           name="Appenzeller Bier"
           img="Appenzeller Bier.png"
@@ -108,7 +110,16 @@
         />
       </span>
     </span>
-
+    <span class="flex justify-center font-bold text-2xl osm:text-lg mt-8 mb-4"
+      >Hosting gesponsert von</span
+    >
+    <span class="flex justify-center flex-wrap gap-8 items-center">
+      <Sponsor
+        name="PBC World"
+        img="PBC.png"
+        link="https://shop.pbcworldag.ch/"
+      />
+    </span>
     <span class="flex justify-center font-bold text-2xl osm:text-lg mt-8"
       >weitere Sponsoren</span
     >
@@ -159,13 +170,7 @@
           img="NadineSaxer.png"
           link="https://www.nadinesaxer.ch/"
         />
-        <Sponsor name="Neftiquilter" img="Neftiquilter-Logo.png" link=" " />
         <Sponsor name="NikHäne" img="NikHäne.png" link="https://nikhaene.ch/" />
-        <Sponsor
-          name="PBC World"
-          img="PBC.png"
-          link="https://shop.pbcworldag.ch/"
-        />
         <Sponsor
           name="roth gerüste"
           img="rothgerüste.png"

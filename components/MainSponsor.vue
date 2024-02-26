@@ -1,5 +1,5 @@
 <template>
-  <div class="w-60 cursor-pointer">
+  <div class="w-64 cursor-pointer">
     <a :href="props.link" target="_blank">
       <img
         class=""
