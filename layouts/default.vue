@@ -1,7 +1,4 @@
 <template>
-  <!-- Hintergrund, falls Bildschirm sehr breit ist -->
-  <div class="absolute top-0 left-0 h-screen w-screen bg-secondary -z-10"></div>
-
   <!-- Navigationsleiste -->
   <nav
     class="flex align-middle justify-between bg-primary p-4 md:px-8 items-center drop-shadow-xl"
@@ -67,18 +64,130 @@
 
   <!-- Content -->
   <slot />
-
   <!-- Sponsor Section -->
-  <div class="bg-secondary w-full">
+  <div class="bg-secondary pb-16 px-16">
     <span class="flex flex-wrap justify-center p-4 gap-8 items-center">
-      <img src="/img/okdorfet.svg" class="h-32" alt="" />
+      <img src="/img/okdorfet.svg" class="h-44" alt="" />
       <span class="text-3xl osm:text-2xl font-semibold"
         >Verein OK Dorfet Neftenbach</span
       >
     </span>
-    <!-- <span class="flex justify-center text-2xl osm:text-lg"
+    <span class="flex justify-center text-2xl osm:text-lg mb-4"
       >mit der Unterstützung von</span
-    > -->
+    >
+    <span class="">
+      <span class="flex justify-center font-bold text-5xl osm:text-lg mb-8"
+        >Hauptsponsoren</span
+      >
+    </span>
+    <span class="m-8">
+      <span class="flex justify-center flex-wrap gap-8 items-center mb-8">
+        <MainSponsor
+          name="Appenzeller Bier"
+          img="Appenzeller Bier.png"
+          link="https://appenzellerbier.ch/de/"
+        />
+        <MainSponsor
+          name="Der Landbote"
+          img="DerLandbote.png"
+          link="https://www.landbote.ch/"
+        />
+        <MainSponsor
+          name="Friho"
+          img="Friho.png"
+          link="https://www.friho.ch/"
+        />
+        <MainSponsor
+          name="Gemeinde"
+          img="Gemeinde.png"
+          link="https://www.neftenbach.ch/de/"
+        />
+        <MainSponsor name="ZLB" img="ZLB.png" link="https://www.zlb.ch/" />
+        <MainSponsor
+          name="Zwiwo"
+          img="Zwiwo.png"
+          link="https://www.zwiwo.ch/"
+        />
+      </span>
+    </span>
+    <span class="flex justify-center font-bold text-2xl osm:text-lg mt-8 mb-4"
+      >Hosting gesponsert von</span
+    >
+    <span class="flex justify-center flex-wrap gap-8 items-center">
+      <Sponsor
+        name="PBC World"
+        img="PBC.png"
+        link="https://shop.pbcworldag.ch/"
+      />
+    </span>
+    <span class="flex justify-center font-bold text-2xl osm:text-lg mt-8"
+      >weitere Sponsoren</span
+    >
+    <span class="mx-8">
+      <span class="flex justify-center flex-wrap gap-8 items-center">
+        <Sponsor
+          name="AXA Neftenbach"
+          img="AXA Neftenbach.png"
+          link="https://www.axa.ch/de/ueber-axa/standorte/agenturen/neftenbach_50002339.html"
+        />
+        <Sponsor
+          name="cup&more"
+          img="cupandmore.png"
+          link="https://www.cupandmore.ch/"
+        />
+        <Sponsor
+          name="Gelhaar"
+          img="gelhaar.png"
+          link="https://www.gehlhaar.ch/"
+        />
+        <Sponsor
+          name="Heiniger AG"
+          img="heiniger.png"
+          link="https://www.e-heiniger.ch/"
+        />
+        <Sponsor
+          name="Pneu-Shop Helfenstein"
+          img="Helfenstein.png"
+          link="https://www.pneu-helfenstein.ch/"
+        />
+        <Sponsor
+          name="IrchelDrogerie"
+          img="IrchelDrogerie.png"
+          link="https://www.e-heiniger.ch/"
+        />
+        <Sponsor
+          name="dieMobiliar"
+          img="mobiliar.png"
+          link="https://www.mobiliar.ch/"
+        />
+        <Sponsor
+          name="Moser Gartengestaltung"
+          img="moser.png"
+          link="http://www.moser-gartengestaltung.ch/D/index.php"
+        />
+        <Sponsor
+          name="Mökah"
+          img="mökah.png"
+          link="https://moekah.moekah-gruppe.ch/"
+        />
+        <Sponsor
+          name="NadineSaxer"
+          img="NadineSaxer.png"
+          link="https://www.nadinesaxer.ch/"
+        />
+        <Sponsor name="NikHäne" img="NikHäne.png" link="https://nikhaene.ch/" />
+        <Sponsor
+          name="roth gerüste"
+          img="rothgerüste.png"
+          link="https://www.rothgerueste.ch/"
+        />
+        <Sponsor
+          name="Sprenger Söhne AG"
+          img="sprenger.png"
+          link="https://www.sprenger-soehne.ch/"
+        />
+      </span>
+    </span>
   </div>
 </template>
 

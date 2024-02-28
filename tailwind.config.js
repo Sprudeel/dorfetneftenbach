@@ -29,7 +29,7 @@ export default {
       white: "#FFFFFF",
     },
     fontFamily: {
-      sans: ["Avenir Next Condensed"],
+      avenir: ["Avenir Next Condensed"],
     },
   },
   plugins: [],
