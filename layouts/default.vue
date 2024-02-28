@@ -146,6 +146,11 @@
           link="https://www.e-heiniger.ch/"
         />
         <Sponsor
+          name="Pneu-Shop Helfenstein"
+          img="Helfenstein.png"
+          link="https://www.pneu-helfenstein.ch/"
+        />
+        <Sponsor
           name="IrchelDrogerie"
           img="IrchelDrogerie.png"
           link="https://www.e-heiniger.ch/"

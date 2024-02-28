@@ -1,5 +1,5 @@
 {
-  "date": "2024-02-26T21:18:12.373Z",
+  "date": "2024-02-28T18:06:00.892Z",
   "preset": "static",
   "commands": {
     "preview": "npx serve ./public"
