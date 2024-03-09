@@ -186,6 +186,11 @@
           img="sprenger.png"
           link="https://www.sprenger-soehne.ch/"
         />
+        <Sponsor
+          name="Weingut zum Frohof"
+          img="WeingutFrohof.jpg"
+          link="https://www.frohhof.ch/"
+        />
       </span>
     </span>
   </div>
