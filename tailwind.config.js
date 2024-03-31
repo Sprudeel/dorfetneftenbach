@@ -13,7 +13,14 @@ export default {
     `~/app.config.{js,ts}`,
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        primary: "#1C4654",
+        secondary: "#C2B49A",
+        accent: "#E53A5A",
+        white: "#FFFFFF",
+      },
+    },
     screens: {
       sm: "320px",
       ms: "450px",
@@ -21,13 +28,9 @@ export default {
       lg: "976px",
       xl: "1440px",
       osm: [{ min: "320px", max: "449px" }],
+      ofp: [{ min: "320px", max: "767px" }],
     },
-    colors: {
-      primary: "#1C4654",
-      secondary: "#C2B49A",
-      accent: "#E53A5A",
-      white: "#FFFFFF",
-    },
+
     fontFamily: {
       avenir: ["Avenir Next Condensed"],
     },

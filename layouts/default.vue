@@ -28,7 +28,7 @@
   <!-- Mobile Hamburger Menu -->
   <span
     v-if="showMenu"
-    class="top-0 fixed grid place-items-center min-h-full min-w-full"
+    class="top-0 fixed grid place-items-center min-h-full z-50 min-w-full"
   >
     <Icon
       v-if="showMenu"
