@@ -189,7 +189,7 @@
           Chasperlitheater</FpText
         >
         <hr class="my-4" />
-        <img src="/img/fp/Hexenhuus.JPG" class="w-48 mx-auto" alt="" />
+        <img src="/img/fp/Hexenhuus.jpg" class="w-48 mx-auto" alt="" />
         <div class="mx-auto text-center">
           <FpText class="font-bold">Dä Chasperli und Zauberblueme</FpText>
           <br />
@@ -197,7 +197,7 @@
         </div>
 
         <hr class="my-4" />
-        <img src="/img/fp/Hexenhuus.JPG" class="w-48 mx-auto" alt="" />
+        <img src="/img/fp/Hexenhuus.jpg" class="w-48 mx-auto" alt="" />
         <div class="mx-auto text-center">
           <FpText class="font-bold">Dä Tüüfel Luuspelz und s'Pilzfrauel</FpText>
           <br />
