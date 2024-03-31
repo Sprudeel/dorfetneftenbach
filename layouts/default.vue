@@ -28,7 +28,7 @@
   <!-- Mobile Hamburger Menu -->
   <span
     v-if="showMenu"
-    class="top-0 fixed grid place-items-center min-h-full min-w-full"
+    class="top-0 fixed grid place-items-center min-h-full z-50 min-w-full"
   >
     <Icon
       v-if="showMenu"
@@ -126,6 +126,11 @@
     <span class="mx-8">
       <span class="flex justify-center flex-wrap gap-8 items-center">
         <Sponsor
+          name="AlbinMühle"
+          img="AlbinMuehle.png"
+          link="https://www.muehle-transporte.ch/"
+        />
+        <Sponsor
           name="AXA Neftenbach"
           img="AXA Neftenbach.png"
           link="https://www.axa.ch/de/ueber-axa/standorte/agenturen/neftenbach_50002339.html"
@@ -182,14 +187,34 @@
           link="https://www.rothgerueste.ch/"
         />
         <Sponsor
+          name="Schreinerei Gaull"
+          img="Schreinerei_Gaull.png"
+          link="https://www.schreinereigaull.ch/"
+        />
+        <Sponsor
           name="Sprenger Söhne AG"
           img="sprenger.png"
           link="https://www.sprenger-soehne.ch/"
         />
         <Sponsor
+          name="Stähli Haustechnik AG"
+          img="Stähli.png"
+          link="https://www.staehli-haustechnik.ch/"
+        />
+        <Sponsor
+          name="Toni Food"
+          img="ToniFood.png"
+          link="https://tonifood.ch/"
+        />
+        <Sponsor
           name="Weingut zum Frohof"
           img="WeingutFrohof.jpg"
           link="https://www.frohhof.ch/"
+        />
+        <Sponsor
+          name="Zanolla AG"
+          img="Zanolla.png"
+          link="https://zanollaag.ch/"
         />
       </span>
     </span>
