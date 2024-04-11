@@ -21,11 +21,6 @@
         description="Das ganze Sortiment von cup&more"
         link="Sortiment Cup and More.pdf"
       />
-      <DownloadItem
-        title="provisorisches Bestellformulare cup&more"
-        description="Formular für die provisorische Bestellung der cup&more Artikel"
-        link="Formular Cup and More.pdf"
-      />
     </div>
   </div>
 </template>
