@@ -71,48 +71,7 @@
           </a>
         </FPBox>
         <!-- Liveticker -->
-        <FPBox
-          col="2"
-          row="1"
-          title="Was geschieht wann?"
-          class="overflow-scroll overflow-x-hidden h-128"
-        >
-          <div>
-            <TDay day="Freitag" />
-            <TItem
-              title="Eröffnung Dorfet"
-              loc="Riesenrad Chilbi"
-              date="Freitag, 18:00 - 19:00"
-            />
-            <TItem
-              title="Eröffnung Dorfet"
-              loc="Riesenrad Chilbi"
-              date="Freitag, 18:00 - 19:00"
-            />
-            <TDay day="Samstag" />
-            <TItem
-              title="Eröffnung Dorfet"
-              loc="Riesenrad Chilbi"
-              date="Freitag, 18:00 - 19:00"
-            />
-            <TItem
-              title="Eröffnung Dorfet"
-              loc="Riesenrad Chilbi"
-              date="Freitag, 18:00 - 19:00"
-            />
-            <TDay day="Sonntag" />
-            <TItem
-              title="Eröffnung Dorfet"
-              loc="Riesenrad Chilbi"
-              date="Freitag, 18:00 - 19:00"
-            />
-            <TItem
-              title="Eröffnung Dorfet"
-              loc="Riesenrad Chilbi"
-              date="Freitag, 18:00 - 19:00"
-            />
-          </div>
-        </FPBox>
+        <EventTicker />
       </div>
       <!-- NICE TO KNOW -->
       <span class="self-center text-accent text-5xl pb-8 font-bold"
@@ -124,7 +83,7 @@
     >
       <!-- CHILBI -->
       <FPBox col="1" row="1" title="" class="md:order-1 xl:order-1">
-        <img src="/img/sponsors/normal/zanolla.png" alt="" />
+        <img src="/img/fp/Zanolla.png" alt="" />
         <FPSubtitle>Gratis Chilbi für Kinder</FPSubtitle>
         <FPText>
           Speziell für unsere kleinen Gäste fahren sämtliche Bahnen auf dem
@@ -189,7 +148,7 @@
           Chasperlitheater</FpText
         >
         <hr class="my-4" />
-        <img src="/img/fp/Hexenhuus.jpg" class="w-48 mx-auto" alt="" />
+        <img src="/img/fp/Blume.jpg" class="w-48 mx-auto" alt="" />
         <div class="mx-auto text-center">
           <FpText class="font-bold">Dä Chasperli und Zauberblueme</FpText>
           <br />
@@ -197,7 +156,7 @@
         </div>
 
         <hr class="my-4" />
-        <img src="/img/fp/Hexenhuus.jpg" class="w-48 mx-auto" alt="" />
+        <img src="/img/fp/Teufel.jpg" class="w-48 mx-auto" alt="" />
         <div class="mx-auto text-center">
           <FpText class="font-bold">Dä Tüüfel Luuspelz und s'Pilzfrauel</FpText>
           <br />
