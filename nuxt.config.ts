@@ -8,6 +8,9 @@ export default defineNuxtConfig({
     cssPath: "~/assets/css/tailwind.css",
     configPath: "~/tailwind.config.js",
   },
+  image: {
+    inject: true
+  },
   // app: {
   //   pageTransition: { name: "page", mode: "out-in" },
   //   head: {
