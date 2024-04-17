@@ -30,12 +30,20 @@ const clock = hours + ":" + minutes
 const events = {
   friday: [
     {
-      title: "Eröffnung Dorfet",
+      title: "Event 1",
       loc: "Riesenrad Chilbi",
       map: "Zanolla",
-      date: "Freitag, 18:00 - 19:00",
-      start: "18:00",
-      end: "19:00"
+      date: "Freitag, 10:00 - 23:00",
+      start: "10:00",
+      end: "23:00"
+    },
+    {
+      title: "Event 2",
+      loc: "Riesenrad Chilbi",
+      map: "Zanolla",
+      date: "Freitag, 23:00 - 23:30",
+      start: "23:00",
+      end: "23:30"
     },
   ]
 }

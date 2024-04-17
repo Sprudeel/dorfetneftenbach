@@ -1,5 +1,5 @@
 <template>
-  <div :class="props.current ? 'text-primary' : 'text-black'">
+  <div :class="props.current ? 'font-bold' : 'text-black'">
   <div class="pb-4" v-if="!props.finished" >
     <div class="flex justify-between items-end">
       <span class="text-3xl">{{ props.title }}</span>
