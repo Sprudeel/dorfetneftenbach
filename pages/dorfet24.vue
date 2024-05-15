@@ -316,14 +316,22 @@
         <div>
           <FpText class="flex items-center justify-center">
             <Icon name="cib:instagram" class="icon" size="24" /><span
-              >&emsp; @dorfetneftenbach</span
+              >&emsp;
+              <NuxtLink to="https://www.instagram.com/dorfetneftenbach/"
+                >@dorfetneftenbach</NuxtLink
+              ></span
             ></FpText
           >
         </div>
+
         <div>
           <FpText class="flex items-center justify-center">
             <Icon name="cib:facebook" class="icon" size="24" /><span
-              >&emsp; @dorfetneftenbach</span
+              >&emsp;
+              <NuxtLink
+                to="https://www.facebook.com/profile.php?id=61557693222085"
+                >Dorfet Neftenbach</NuxtLink
+              ></span
             ></FpText
           >
         </div>
