@@ -5,8 +5,21 @@
     title="Was geschieht wann?"
     class="overflow-scroll overflow-x-hidden h-128"
   >
-    <div v-if="day <= 25">
+    <div v-if="day <= 24">
       <TDay day="Freitag" />
+      <TItem
+        v-for="event in events.friday"
+        :title="event.title"
+        :loc="event.loc"
+        :date="event.date"
+        :map="event.map"
+        :today="day == 24 ? true : false"
+        :current="event.start <= clock ? true : false"
+        :finished="event.end <= clock && day == 24 ? true : false"
+      />
+    </div>
+    <div v-if="day <= 25">
+      <TDay day="Samstag" />
       <TItem
         v-for="event in events.friday"
         :title="event.title"
@@ -18,8 +31,19 @@
         :finished="event.end <= clock && day == 25 ? true : false"
       />
     </div>
-    <TDay day="Samstag" />
-    <TDay day="Sonntag" />
+    <div v-if="day <= 26">
+      <TDay day="Sonntag" />
+      <TItem
+        v-for="event in events.friday"
+        :title="event.title"
+        :loc="event.loc"
+        :date="event.date"
+        :map="event.map"
+        :today="day == 26 ? true : false"
+        :current="event.start <= clock ? true : false"
+        :finished="event.end <= clock && day == 26 ? true : false"
+      />
+    </div>
   </FPBox>
 </template>
 
@@ -92,18 +116,26 @@
         map: "Mainstage",
         date: "Freitag, 23:30 - 01:00",
         start: "23:30",
+        end: "00:00",
+      },
+    ],
+    saturday: [
+      {
+        title: "Ramsal",
+        loc: "Mainstage",
+        map: "Mainstage",
+        date: "Samstag, 00:00 - 01:00",
+        start: "00:00",
         end: "01:00",
       },
       {
         title: "Luca Steam",
         loc: "Mainstage",
         map: "Mainstage",
-        date: "Freitag, 01:00 - 02:00",
+        date: "Samstag, 01:00 - 02:00",
         start: "01:00",
         end: "02:00",
       },
-    ],
-    saturday: [
       {
         title: "The Blue Sound Rockets",
         loc: "Mainstage",
@@ -216,6 +248,8 @@
         start: "23:00",
         end: "00:00",
       },
+    ],
+    sunday: [
       {
         title: "Mike Candys",
         loc: "Mainstage",
@@ -240,8 +274,6 @@
         start: "02:30",
         end: "04:00",
       },
-    ],
-    sunday: [
       {
         title: "Kirchturmbesteigung & Kügelibahn",
         loc: "Ref. Kirchgemeinde Neftenbach",
