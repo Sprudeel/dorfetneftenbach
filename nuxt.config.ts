@@ -9,15 +9,20 @@ export default defineNuxtConfig({
     configPath: "~/tailwind.config.js",
   },
   image: {
-    inject: true
+    inject: true,
   },
-  // app: {
-  //   pageTransition: { name: "page", mode: "out-in" },
-  //   head: {
-  //     charset: "utf-8",
-  //     viewport: "width=device-width, initial-scale=1",
-  //   },
-  // },
+  app: {
+    head: {
+      charset: "utf-8",
+      viewport: "width=device-width, initial-scale=1",
+      script: [
+        {
+          children:
+            'defer src="https://cloud.umami.is/script.js" data-website-id="23328b7d-cce9-4b49-a378-df32729c2d68"',
+        },
+      ],
+    },
+  },
   build: {
     html: {
       minify: {

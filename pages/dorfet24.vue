@@ -142,41 +142,41 @@
         title="Chasperlitheater"
         class="relative md:row-span-3 xl:row-span-2 md:order-4 xl:order-3"
       >
-        <FpText
+        <FPText
           >Chasperellas spielen an unserer Dorfet in Neftenbach für unese
           kleinen Festbesucher und Festbesucherinnen zwei
-          Chasperlitheater</FpText
+          Chasperlitheater</FPText
         >
         <hr class="my-4" />
         <img src="/img/fp/Blume.jpg" class="w-48 mx-auto" alt="" />
         <div class="mx-auto text-center">
-          <FpText class="font-bold">Dä Chasperli und Zauberblueme</FpText>
+          <FPText class="font-bold">Dä Chasperli und Zauberblueme</FPText>
           <br />
-          <FpText>Samstag 14.00 Uhr und 16.00 Uhr</FpText>
+          <FPText>Samstag 14.00 Uhr und 16.00 Uhr</FPText>
         </div>
 
         <hr class="my-4" />
         <img src="/img/fp/Teufel.jpg" class="w-48 mx-auto" alt="" />
         <div class="mx-auto text-center">
-          <FpText class="font-bold">Dä Tüüfel Luuspelz und s'Pilzfrauel</FpText>
+          <FPText class="font-bold">Dä Tüüfel Luuspelz und s'Pilzfrauel</FPText>
           <br />
-          <FpText>Sonntag 14.00 Uhr und 16.00 Uhr</FpText>
+          <FPText>Sonntag 14.00 Uhr und 16.00 Uhr</FPText>
         </div>
         <hr class="my-4" />
         <div class="mx-auto text-center">
-          <FpText class="font-bold"
+          <FPText class="font-bold"
             ><Icon name="ic:location-on" color="black" class="icon" /> Turnhalle
-            Drei Linden</FpText
+            Drei Linden</FPText
           >
           <br />
-          <FpText class="font-bold"
+          <FPText class="font-bold"
             ><Icon name="humbleicons:money" color="black" class="icon" /> CHF
-            5.00 pro Person</FpText
+            5.00 pro Person</FPText
           >
           <br />
-          <FpText
+          <FPText
             >Kein Vorverkauf, freie Platzwahl Das Kasperlistück dauert ca. 25
-            min</FpText
+            min</FPText
           >
         </div>
       </FPBox>
@@ -192,26 +192,26 @@
           class="absolute w-32 right-5 bottom-5"
           alt=""
         />
-        <FpText
+        <FPText
           >Lassen Sie sich von den üppigen Farben und den phantasievollen Formen
           unserer textilen Kunstwerke begeistern. Wir zeigen neben der
-          Hauptausstellung zwei Sonderschauen zu bestimmten Themen.</FpText
+          Hauptausstellung zwei Sonderschauen zu bestimmten Themen.</FPText
         >
         <br /><br />
-        <FpText
+        <FPText
           >Auch dieses Mal können Sie wieder eine Quiltdecke gewinnen. Besuchen
           Sie unsere Ausstellung und mit etwas Glück gehört dieses schöne Werk
-          Ihnen.</FpText
+          Ihnen.</FPText
         ><br /><br />
-        <FpText
+        <FPText
           >Die Ausstellung mit einer Kaffee-Ecke findet wieder in der
-          Mehrzweckhalle Auenrain im Primarschulhaus statt.</FpText
+          Mehrzweckhalle Auenrain im Primarschulhaus statt.</FPText
         ><br /><br />
-        <FpText
+        <FPText
           >Unsere Öffnungszeiten sind: <br />
           Freitag 18:00 - 22:00 Uhr <br />
           Samstag 11:00 - 22:00 Uhr <br />
-          Sonntag 10:30 - 18:00 Uhr</FpText
+          Sonntag 10:30 - 18:00 Uhr</FPText
         >
       </FPBox>
       <!-- KIRCHE -->
@@ -221,25 +221,25 @@
         title='"Die Kugel rollt..."'
         class="relative md:order-5 xl:row-span-2 xl:order-4"
       >
-        <FpText
+        <FPText
           >Sonntag 26. Mai <br />
           Ökumenischer Dorfet-Gottesdienst <br />
-          Beginn: 10.00 Uhr Kirchenplatz, bei Regen in der Kirche</FpText
+          Beginn: 10.00 Uhr Kirchenplatz, bei Regen in der Kirche</FPText
         >
         <br /><br />
-        <FpText
+        <FPText
           >Im Normalfall rollt die Kugel des Lebens. Manchmal rollt die Kugel
           aber nicht oder fällt aus der Bahn. Wie gestalten wir unser buntes
-          Leben?</FpText
+          Leben?</FPText
         ><br /><br />
-        <FpText
+        <FPText
           >Der ökumenische Gottesdienst wird geleitet von Pfarrerin Barbara von
           Arburg und Pfarrer Andreas Goerlich, reformierte Kirche Neftenbach,
           Carolin Suhling, katholische Kirche und Pastor Wilf Gasser,
           Mosaikkirche. Musikalische Unterstützung durch die Band der
-          Mosaikkirche.</FpText
+          Mosaikkirche.</FPText
         ><br /><br />
-        <FpText>Wir freuen uns auf viele Besucher.</FpText>
+        <FPText>Wir freuen uns auf viele Besucher.</FPText>
       </FPBox>
       <!-- JUGENDSCHUTZ -->
       <FPBox
@@ -248,7 +248,7 @@
         title="Jugendschutz"
         class="md:order-2 md:col-span-1 xl:row-span-1 xl:col-span-2 xl:order-5"
       >
-        <FpText
+        <FPText
           >Die Organisatoren haben sich verpflichtet, Kinder und Jugendliche vor
           Alkoholmissbrauch zu schützen. Anstelle einer aufwändigen Ausweis-
           kontrolle können sich die Jugendlichen bei allen Festwirtschaften
@@ -256,7 +256,7 @@
           Festwirtschaftsbetreiber ist es somit einfacher, die Jugendlichen
           stufengerecht zu bewirten, d.h. Bier und Wein ab Geburtsdatum 24. Mai
           2008 und Alkoholkonsum auf eigene Ver- antwortung ab Geburtsdatum 24.
-          Mai 2006.</FpText
+          Mai 2006.</FPText
         >
       </FPBox>
       <!-- SOCIAL -->
@@ -266,32 +266,32 @@
         title="Soziale Medien"
         class="relative md:order-6 xl:order-8"
       >
-        <FpText
+        <FPText
           >Folge uns neu auch auf Instagram und Facebook, um nichts mehr zu
-          verpassen!</FpText
+          verpassen!</FPText
         >
         <br />
         <br />
         <div>
-          <FpText class="flex items-center justify-center">
+          <FPText class="flex items-center justify-center">
             <Icon name="cib:instagram" class="icon" size="24" /><span
               >&emsp;
               <NuxtLink to="https://www.instagram.com/dorfetneftenbach/"
                 >@dorfetneftenbach</NuxtLink
               ></span
-            ></FpText
+            ></FPText
           >
         </div>
-
+        <br />
         <div>
-          <FpText class="flex items-center justify-center">
+          <FPText class="flex items-center justify-center">
             <Icon name="cib:facebook" class="icon" size="24" /><span
               >&emsp;
               <NuxtLink
                 to="https://www.facebook.com/profile.php?id=61557693222085"
                 >Dorfet Neftenbach</NuxtLink
               ></span
-            ></FpText
+            ></FPText
           >
         </div>
       </FPBox>
