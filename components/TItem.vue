@@ -1,5 +1,6 @@
 <template>
-  <div class="pb-4">
+  <div :class="props.current ? 'font-bold' : 'text-black'">
+  <div class="pb-4" v-if="!props.finished" >
     <div class="flex justify-between items-end">
       <span class="text-3xl">{{ props.title }}</span>
       <span class="text-2xl cursor-pointer"
@@ -10,6 +11,7 @@
     </div>
     <div class="text-gray-900">{{ props.date }}</div>
   </div>
+</div>
 </template>
 
 <script setup>
@@ -24,6 +26,18 @@
     },
     date: {
       type: String,
+      required: true,
+    },
+    map: {
+      type: String,
+      required: true,
+    },
+    current: {
+      type: Boolean,
+      required: true,
+    },
+    finished: {
+      type: Boolean,
       required: true,
     },
   });

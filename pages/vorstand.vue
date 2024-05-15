@@ -22,7 +22,7 @@
         name="Michèle Güttinger"
         role="Administration"
         mail="admin(ät)dorfetneftenbach.ch"
-        img="Michèle"
+        img="Michele"
       />
       <OKMember
         name="Res Vögele"

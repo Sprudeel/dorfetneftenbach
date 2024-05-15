@@ -2,11 +2,8 @@
   <div>
     <div class="">
       <div class="w-52">
-        <img
-          class="shadow-2xl"
-          :src="'/img/ok/' + props.img + '.jpg'"
-          :alt="props.name"
-        />
+        <NuxtImg 
+          class="shadow-2xl" :src="'/img/ok/' + props.img + '.JPG'" :alt="props.name" />
       </div>
       <div class="ml-1 mt-2 mr-2">
         <h3 class="text-2xl font-semibold">{{ props.name }}</h3>
