@@ -58,13 +58,9 @@
             Version. Mit Livestandort und Suchfunktion lässt sich nun alles ganz
             einfach finden!
           </FPText>
-          <a
-            href="https://dev.map.dorfetneftenbach.lchsd.ch/"
-            target="_blank"
-            class=""
-          >
+          <a href="https://map.dorfetneftenbach.ch/" target="_blank" class="">
             <iframe
-              src="https://dev.map.dorfetneftenbach.lchsd.ch/"
+              src="https://map.dorfetneftenbach.ch/"
               frameborder="0"
               class="w-full h-96 pt-4 pointer-events-none"
             ></iframe>
