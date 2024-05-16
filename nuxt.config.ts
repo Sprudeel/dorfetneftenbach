@@ -21,6 +21,7 @@ export default defineNuxtConfig({
           src: "https://cloud.umami.is/script.js",
           "data-website-id": "23328b7d-cce9-4b49-a378-df32729c2d68",
           defer: true,
+          crossorigin: "anonymous",
         },
       ],
     },
