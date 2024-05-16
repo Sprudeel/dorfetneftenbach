@@ -21,7 +21,7 @@
     <div v-if="day <= 25">
       <TDay day="Samstag" />
       <TItem
-        v-for="event in events.friday"
+        v-for="event in events.saturday"
         :title="event.title"
         :loc="event.loc"
         :date="event.date"
@@ -34,7 +34,7 @@
     <div v-if="day <= 26">
       <TDay day="Sonntag" />
       <TItem
-        v-for="event in events.friday"
+        v-for="event in events.sunday"
         :title="event.title"
         :loc="event.loc"
         :date="event.date"
