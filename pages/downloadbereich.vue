@@ -22,9 +22,14 @@
         link="Sortiment Cup and More.pdf"
       />
       <DownloadItem
-        title="provisorisches Bestellformulare cup&more"
-        description="Formular für die provisorische Bestellung der cup&more Artikel"
-        link="Formular Cup and More.pdf"
+        title="Bestellformular cup&more"
+        description="Das definitive Bestellformular von cup&more"
+        link="Bestellformular.pdf"
+      />
+      <DownloadItem
+        title="Merkblatt cup&more"
+        description="Merkblatt zu cup&more"
+        link="Merkblatt.pdf"
       />
     </div>
   </div>

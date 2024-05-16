@@ -311,9 +311,3 @@
     ],
   });
 </script>
-
-<style scoped>
-  .icon {
-    vertical-align: -2px;
-  }
-</style>
