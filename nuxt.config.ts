@@ -2,6 +2,7 @@
 export default defineNuxtConfig({
   devtools: { enabled: false },
   modules: ["@nuxtjs/tailwindcss", "nuxt-icon", "@nuxt/image"],
+  buildModules: ["@aceforth/nuxt-optimized-images"],
   ssr: true,
   target: "static",
   tailwindcss: {
@@ -17,8 +18,9 @@ export default defineNuxtConfig({
       viewport: "width=device-width, initial-scale=1",
       script: [
         {
-          children:
-            'defer src="https://cloud.umami.is/script.js" data-website-id="23328b7d-cce9-4b49-a378-df32729c2d68"',
+          src: "https://cloud.umami.is/script.js",
+          datawebsiteid: "23328b7d-cce9-4b49-a378-df32729c2d68",
+          defer: true,
         },
       ],
     },
