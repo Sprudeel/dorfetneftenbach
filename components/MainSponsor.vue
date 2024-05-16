@@ -1,11 +1,10 @@
 <template>
   <div class="w-64 cursor-pointer">
     <a :href="props.link" target="_blank">
-      <img
-        class=""
-        :src="'/img/sponsors/main/' + props.img"
-        :alt="props.name"
-      />
+      
+      <NuxtImg 
+          :src="'/img/sponsors/main/' + props.img" :alt="props.name" />
+
     </a>
   </div>
 </template>

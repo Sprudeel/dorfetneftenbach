@@ -84,7 +84,7 @@
       <span class="flex justify-center flex-wrap gap-8 items-center mb-8">
         <MainSponsor
           name="Appenzeller Bier"
-          img="Appenzeller Bier.png"
+          img="AppenzellerBier.png"
           link="https://appenzellerbier.ch/de/"
         />
         <MainSponsor
@@ -132,7 +132,7 @@
         />
         <Sponsor
           name="AXA Neftenbach"
-          img="AXA Neftenbach.png"
+          img="AXANeftenbach.png"
           link="https://www.axa.ch/de/ueber-axa/standorte/agenturen/neftenbach_50002339.html"
         />
         <Sponsor
@@ -172,7 +172,7 @@
         />
         <Sponsor
           name="Mökah"
-          img="mökah.png"
+          img="moekah.png"
           link="https://moekah.moekah-gruppe.ch/"
         />
         <Sponsor
@@ -180,10 +180,10 @@
           img="NadineSaxer.png"
           link="https://www.nadinesaxer.ch/"
         />
-        <Sponsor name="NikHäne" img="NikHäne.png" link="https://nikhaene.ch/" />
+        <Sponsor name="NikHäne" img="NikHaene.png" link="https://nikhaene.ch/" />
         <Sponsor
           name="roth gerüste"
-          img="rothgerüste.png"
+          img="rothgerueste.png"
           link="https://www.rothgerueste.ch/"
         />
         <Sponsor
@@ -198,7 +198,7 @@
         />
         <Sponsor
           name="Stähli Haustechnik AG"
-          img="Stähli.png"
+          img="Staehli.png"
           link="https://www.staehli-haustechnik.ch/"
         />
         <Sponsor
