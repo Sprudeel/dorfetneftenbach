@@ -95,6 +95,14 @@
         end: "22:00",
       },
       {
+        title: "Turnfestparty",
+        loc: "Turnerinnen-Bar",
+        map: "Turnerinnen-Bar",
+        date: "Freitag, 20:00 - 00:00",
+        start: "20:00",
+        end: "00:00",
+      },
+      {
         title: "The Crocks",
         loc: "Mainstage",
         map: "Mainstage",
@@ -127,6 +135,14 @@
         date: "Samstag, 00:00 - 01:00",
         start: "00:00",
         end: "01:00",
+      },
+      {
+        title: "Turnfestparty",
+        loc: "Turnerinnen-Bar",
+        map: "Turnerinnen-Bar",
+        date: "Samstag, 00:00 - 02:00",
+        start: "00:00",
+        end: "02:00",
       },
       {
         title: "Luca Steam",
@@ -217,6 +233,14 @@
         end: "23:00",
       },
       {
+        title: "Jahrzente-Party, 60er - heute",
+        loc: "Turnerinnen-Bar",
+        map: "Turnerinnen-Bar",
+        date: "Samstag, 20:00 - 00:00",
+        start: "20:00",
+        end: "00:00",
+      },
+      {
         title: "DJ Hubi",
         loc: "Wein-Lounge",
         map: "Wein-Lounge",
@@ -257,6 +281,14 @@
         date: "Samstag, 00:00 - 01:00",
         start: "00:00",
         end: "01:00",
+      },
+      {
+        title: "Jahrzente-Party, 60er - heute",
+        loc: "Turnerinnen-Bar",
+        map: "Turnerinnen-Bar",
+        date: "Sonntag, 00:00 - 04:00",
+        start: "00:00",
+        end: "04:00",
       },
       {
         title: "Luca Steam",
