@@ -186,8 +186,8 @@
       },
       {
         title: "Kirchturmbesteigung & Kügelibahn",
-        loc: "Ref. Kirchgemeinde Neftenbach",
-        map: "Ref. Kirchgemeinde Neftenbach",
+        loc: "Ref. Kirchgemeinde Neft.",
+        map: "Ref. Kirchgemeinde Neft.",
         date: "Samstag, 15:15 - 18:18",
         start: "15:15",
         end: "18:18",
@@ -308,8 +308,8 @@
       },
       {
         title: "Kirchturmbesteigung & Kügelibahn",
-        loc: "Ref. Kirchgemeinde Neftenbach",
-        map: "Ref. Kirchgemeinde Neftenbach",
+        loc: "Ref. Kirchgemeinde Neft.",
+        map: "Ref. Kirchgemeinde Neft.",
         date: "Sonntag, 12:12 - 15:15",
         start: "12:12",
         end: "15:15",
