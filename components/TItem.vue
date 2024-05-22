@@ -1,10 +1,10 @@
 <template>
   <div :class="props.current & today ? 'font-bold' : 'text-black'">
     <div class="pb-4" v-if="!props.finished">
-      <div class="flex justify-between items-end">
+      <div class="md:flex justify-between items-end">
         <span class="text-3xl">{{ props.title }}</span>
         <span class="text-2xl cursor-pointer"
-          ><Icon name="ic:location-on" color="black" class="icon" />{{
+          ><br class="sm:block md:hidden"/><Icon name="ic:location-on" color="black" class="icon" />{{
             props.loc
           }}</span
         >
