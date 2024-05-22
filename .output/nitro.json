@@ -1,7 +1,0 @@
-{
-  "date": "2024-05-17T17:04:08.863Z",
-  "preset": "static",
-  "commands": {
-    "preview": "npx serve ./public"
-  }
-}
