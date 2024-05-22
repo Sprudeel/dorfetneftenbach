@@ -2,7 +2,7 @@
   <div class="flex justify-center bg-[#1C4654] py-8">
     <div v-if="countdown_done" class="flex flex-col items-center">
       <img src="/img/dorfet24.png" class="w-2/5 mx-auto" />
-      <span class="text-accent text-4xl font-bold"
+      <span class="text-accent text-4xl font-bold text-center"
         >Die Dorfet hat begonnen!
       </span>
       <span class="text-accent text-2xl font-bold mt-2">auf zum </span>
@@ -82,7 +82,7 @@
   var minutes = ref("...");
   var seconds = ref("...");
   // set the date we're counting down to (24th of May 2024 at 18:00)
-  let countDownDate = new Date("May 24, 2024 18:00:00").getTime();
+  let countDownDate = new Date("May 21, 2024 18:00:00").getTime();
   setInterval(() => {
     let now = new Date().getTime();
     let distance = countDownDate - now;
