@@ -90,9 +90,9 @@
         title: "DJ MiB",
         loc: "Wagenschenke",
         map: "Wagenschenke",
-        date: "Freitag, 20:00 - 22:00",
+        date: "Freitag, 20:00 - 00:00",
         start: "20:00",
-        end: "22:00",
+        end: "00:00",
       },
       {
         title: "The Crocks",
@@ -120,6 +120,14 @@
       },
     ],
     saturday: [
+      {
+        title: "DJ MiB",
+        loc: "Wagenschenke",
+        map: "Wagenschenke",
+        date: "Freitag, 00:00 - 02:00",
+        start: "00:00",
+        end: "02:00",
+      },
       {
         title: "Ramsal",
         loc: "Mainstage",
@@ -170,8 +178,8 @@
       },
       {
         title: "Kirchturmbesteigung & Kügelibahn",
-        loc: "Ref. Kirchgemeinde Neftenbach",
-        map: "Ref. Kirchgemeinde Neftenbach",
+        loc: "Ref. Kirchgemeinde Neft.",
+        map: "Ref. Kirchgemeinde Neft.",
         date: "Samstag, 15:15 - 18:18",
         start: "15:15",
         end: "18:18",
@@ -217,6 +225,14 @@
         end: "23:00",
       },
       {
+        title: "Globus und Slash",
+        loc: "Wagenschenke",
+        map: "Wagenschenke",
+        date: "Samstag, 19:00 - 20:00",
+        start: "19:00",
+        end: "20:00",
+      },
+      {
         title: "DJ Hubi",
         loc: "Wein-Lounge",
         map: "Wein-Lounge",
@@ -231,6 +247,22 @@
         date: "Samstag, 20:45 - 21:45",
         start: "20:45",
         end: "21:45",
+      },
+      {
+        title: "Joad & the sleepy Drummer",
+        loc: "Wagenschenke",
+        map: "Wagenschenke",
+        date: "Samstag, 20:00 - 21:00",
+        start: "20:00",
+        end: "21:00",
+      },
+      {
+        title: "DJ Pattmeister",
+        loc: "Wagenschenke",
+        map: "Wagenschenke",
+        date: "Samstag, 21:00 - 00:00",
+        start: "21:00",
+        end: "00:00",
       },
       {
         title: "JDOB",
@@ -259,6 +291,14 @@
         end: "01:00",
       },
       {
+        title: "LAV x MKEY",
+        loc: "Wagenschenke",
+        map: "Wagenschenke",
+        date: "Samstag, 00:00 - 04:00",
+        start: "00:00",
+        end: "04:00",
+      },
+      {
         title: "Luca Steam",
         loc: "Mainstage",
         map: "Mainstage",
@@ -276,8 +316,8 @@
       },
       {
         title: "Kirchturmbesteigung & Kügelibahn",
-        loc: "Ref. Kirchgemeinde Neftenbach",
-        map: "Ref. Kirchgemeinde Neftenbach",
+        loc: "Ref. Kirchgemeinde Neft.",
+        map: "Ref. Kirchgemeinde Neft.",
         date: "Sonntag, 12:12 - 15:15",
         start: "12:12",
         end: "15:15",

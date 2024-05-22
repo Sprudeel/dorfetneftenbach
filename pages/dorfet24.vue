@@ -236,24 +236,39 @@
           Mosaikkirche.</FPText
         ><br /><br />
         <FPText>Wir freuen uns auf viele Besucher.</FPText>
+        <br />
+        <img src="/img/fp/kirche.png" class="w-32 mx-auto" alt="Kirchenlogo" />
       </FPBox>
       <!-- JUGENDSCHUTZ -->
       <FPBox
-        col="2"
+        col="1"
         row="1"
         title="Jugendschutz"
-        class="md:order-2 md:col-span-1 xl:row-span-1 xl:col-span-2 xl:order-5"
+        class="md:order-9 md:col-span-1 xl:row-span-1 xl:col-span-1 xl:order-9"
       >
-        <FPText
-          >Die Organisatoren haben sich verpflichtet, Kinder und Jugendliche vor
+        <p class="text-sm">
+          Die Organisatoren haben sich verpflichtet, Kinder und Jugendliche vor
           Alkoholmissbrauch zu schützen. Anstelle einer aufwändigen Ausweis-
           kontrolle können sich die Jugendlichen bei allen Festwirtschaften
           einmal ausweisen und erhalten einen farbigen Festbändel. Für die
           Festwirtschaftsbetreiber ist es somit einfacher, die Jugendlichen
           stufengerecht zu bewirten, d.h. Bier und Wein ab Geburtsdatum 24. Mai
           2008 und Alkoholkonsum auf eigene Ver- antwortung ab Geburtsdatum 24.
-          Mai 2006.</FPText
+          Mai 2006.
+        </p>
+      </FPBox>
+      <!-- JUGENDSCHUTZ -->
+      <FPBox
+        col="1"
+        row="1"
+        title="Riesenrad"
+        class="md:order-2 md:col-span-1 xl:row-span-1 xl:col-span-1 xl:order-5"
+      >
+        <FPText
+          >Schon gewusst? An der Dorfet Neftenbach steht das grösste Riesenrad
+          der Schweiz!</FPText
         >
+        <img src="/img/fp/riesenrad.JPG" alt="" class="mt-4" />
       </FPBox>
       <!-- SOCIAL -->
       <FPBox
