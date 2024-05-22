@@ -237,7 +237,11 @@
         ><br /><br />
         <FPText>Wir freuen uns auf viele Besucher.</FPText>
         <br />
-        <img src="/img/fp/kirche.png" class="w-32 mx-auto" alt="Kirchenlogo" />
+        <NuxtImg
+          src="/img/fp/kirche.png"
+          class="w-32 mx-auto"
+          alt="Kirchenlogo"
+        />
       </FPBox>
       <!-- JUGENDSCHUTZ -->
       <FPBox
@@ -268,7 +272,7 @@
           >Schon gewusst? An der Dorfet Neftenbach steht das grösste Riesenrad
           der Schweiz!</FPText
         >
-        <img src="/img/fp/riesenrad.JPG" alt="" class="mt-4" />
+        <NuxtImg src="/img/fp/riesenrad.JPG" alt="" class="mt-4" />
       </FPBox>
       <!-- SOCIAL -->
       <FPBox
