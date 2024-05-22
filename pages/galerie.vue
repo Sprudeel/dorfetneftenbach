@@ -1,7 +1,9 @@
 <template>
-  <div class="z-10 grid place-items-center h-96 font-medium text-3xl px-32">
-    Diese Sektion der Webseite befindet sich noch im Aufbau und wird zu einem
-    späteren Zeitpunkt veröffentlicht.
+  <div class="bg-secondary p-12">
+    <NuxtImg src="/img/gallery/riesenrad.JPG" />
+    <p class="text-xl p-4 text-center">
+      Weitere Fotos werden fortlaufend hier veröffentlicht!
+    </p>
   </div>
 </template>
 
