@@ -1,7 +1,20 @@
 <template>
   <div class="flex justify-center bg-[#1C4654] py-8">
+    <div v-if="countdown_done" class="flex flex-col items-center">
+      <img src="/img/dorfet24.png" class="w-2/5 mx-auto" />
+      <span class="text-accent text-4xl font-bold"
+        >Die Dorfet hat begonnen!
+      </span>
+      <span class="text-accent text-2xl font-bold mt-2">auf zum </span>
+      <NuxtLink
+        to="dorfet24"
+        class="text-white font-bold text-4xl py-3 px-4 m-4 bg-accent rounded-lg"
+      >
+        Festprogramm
+      </NuxtLink>
+    </div>
     <!-- Big Countdown -->
-    <span class="hidden md:block">
+    <span class="hidden md:block" v-if="!countdown_done">
       <div class="flex flex-wrap gap-8">
         <span class="self-center w-2/4 shrink-0">
           <img src="/img/dorfet24.png" class="shrink-0" />
@@ -29,7 +42,7 @@
     </span>
 
     <!-- Small Countdown -->
-    <span class="md:hidden block">
+    <span class="md:hidden block" v-if="!countdown_done">
       <div class="flex flex-col gap-8">
         <span class="self-center w-4/5 sm:w-3/4 shrink-0">
           <img src="/img/dorfet24.png" class="shrink-0" />
@@ -62,6 +75,8 @@
     ],
   });
 
+  var countdown_done = ref(false);
+
   var days = ref("...");
   var hours = ref("...");
   var minutes = ref("...");
@@ -80,8 +95,7 @@
     seconds.value = Math.floor((distance % (1000 * 60)) / 1000);
 
     if (distance < 0) {
-      clearInterval(x);
-      console.log("Irgendetwas lief schief!");
+      countdown_done = true;
     }
   }, 1000);
 </script>
