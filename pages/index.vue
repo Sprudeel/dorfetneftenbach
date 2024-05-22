@@ -82,7 +82,7 @@
   var minutes = ref("...");
   var seconds = ref("...");
   // set the date we're counting down to (24th of May 2024 at 18:00)
-  let countDownDate = new Date("May 21, 2024 18:00:00").getTime();
+  let countDownDate = new Date("May 24, 2024 18:00:00").getTime();
   setInterval(() => {
     let now = new Date().getTime();
     let distance = countDownDate - now;
