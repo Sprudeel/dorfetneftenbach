@@ -21,7 +21,6 @@ export default defineNuxtConfig({
           src: "https://umami-containerapp.wittyglacier-82143fa5.switzerlandnorth.azurecontainerapps.io/umami.js",
           "data-website-id": "117ff00b-01a4-459b-9040-5253e51ec92f",
           defer: true,
-          crossorigin: "anonymous",
         },
       ],
     },
