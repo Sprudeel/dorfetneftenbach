@@ -82,12 +82,14 @@
         <img src="/img/fp/Zanolla.png" alt="" />
         <FPSubtitle>Gratis Chilbi für Kinder</FPSubtitle>
         <FPText>
-          Speziell für unsere kleinen Gäste fahren sämtliche Bahnen auf dem
+          Speziell für unsere kleinen Gäste fahren sämtliche Bahnen* auf dem
           Festareal am
           <br />
           <span class="font-bold">So, 26. Mai von 10.30 - 11.00 gratis! </span>
           <br />
           Herzlichen Dank für diese grosszügige Geste!
+          <br /> <br />
+          *ausgenommen Riesenrad
         </FPText>
       </FPBox>
       <!-- BUS -->
