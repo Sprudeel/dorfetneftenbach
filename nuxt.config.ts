@@ -18,8 +18,8 @@ export default defineNuxtConfig({
       viewport: "width=device-width, initial-scale=1",
       script: [
         {
-          src: "https://cloud.umami.is/script.js",
-          "data-website-id": "23328b7d-cce9-4b49-a378-df32729c2d68",
+          src: "https://umami-containerapp.wittyglacier-82143fa5.switzerlandnorth.azurecontainerapps.io/umami.js",
+          "data-website-id": "117ff00b-01a4-459b-9040-5253e51ec92f",
           defer: true,
           crossorigin: "anonymous",
         },
