@@ -1,7 +1,7 @@
 {
-  "date": "2024-09-05T13:50:39.147Z",
-  "preset": "node-server",
+  "date": "2024-09-10T19:55:24.289Z",
+  "preset": "static",
   "commands": {
-    "preview": "node ./server/index.mjs"
+    "preview": "npx serve ./public"
   }
 }
