@@ -1,76 +1,43 @@
 <template>
-  <div class="flex justify-center bg-[#1C4654] py-8">
-    <div v-if="countdown_done" class="flex flex-col items-center">
-      <img src="/img/dorfet24.png" class="w-2/5 mx-auto" />
-      <span class="text-accent text-4xl font-bold text-center"
-        >Die Dorfet hat begonnen!
-      </span>
-      <span class="text-accent text-2xl font-bold mt-2">auf zum </span>
-      <NuxtLink
-        to="dorfet24"
-        class="text-white font-bold text-4xl py-3 px-4 m-4 bg-accent rounded-lg"
-      >
-        Festprogramm
-      </NuxtLink>
-    </div>
-    <!-- Big Countdown -->
-    <span class="hidden md:block" v-if="!countdown_done">
-      <div class="flex flex-wrap gap-8">
-        <span class="self-center w-2/4 shrink-0">
-          <img src="/img/dorfet24.png" class="shrink-0" />
-        </span>
-        <span class="self-center w-1/3 relative">
-          <p class="text-white text-2xl mb-2">Noch</p>
-          <p class="my-8">
-            <span class="countdown-number"> {{ days }} </span>
-            <span class="countdown-text"> Tage </span>
-          </p>
-          <p class="my-8">
-            <span class="countdown-number"> {{ hours }} </span>
-            <span class="countdown-text"> Stunden </span>
-          </p>
-          <p class="my-8">
-            <span class="countdown-number"> {{ minutes }} </span>
-            <span class="countdown-text"> Minuten </span>
-          </p>
-          <p class="my-8">
-            <span class="countdown-number"> {{ seconds }} </span>
-            <span class="countdown-text"> Sekunden </span>
-          </p>
-        </span>
-      </div>
-    </span>
+  <p class="w-full text-center text-xl md:text-2xl px-8 md:px-32 pt-16">Die alle drei Jahre stattfindende Dorfet in Neftenbach ist ein besonderes Ereignis mit vielfältigen Aktivitäten für alle. Zuletzt fand sie im 2024 statt. Impressionen dazu finden Sie in der Galerie. Die Vorfreude für die</p>
+  <div class="flex justify-center  py-8">
 
-    <!-- Small Countdown -->
-    <span class="md:hidden block" v-if="!countdown_done">
+    <!-- Countdown -->
+    <span class="" v-if="!countdown_done">
+      <div class="flex gap-16 justify-center">
+        <img class="md:block hidden w-36" src="/img/triangles.svg" alt="">
       <div class="flex flex-col gap-8">
-        <span class="self-center w-4/5 sm:w-3/4 shrink-0">
-          <img src="/img/dorfet24.png" class="shrink-0" />
+        <span class="mx-auto text-center lg:text-6xl text-4xl text-black font-bold w-4/5 sm:w-3/4 shrink-0">
+          Dorfet 2027
         </span>
+        <span class="mx-auto text-center text-xl">die in </span>
         <span class="">
           <span class="flex gap-4 justify-center">
             <CountDownNumberMobile :number="days" description="Tage" />
-            <span class="text-white text-3xl ms:text-5xl">:</span>
+            <span class="text-black text-3xl ms:text-2xl">:</span>
             <CountDownNumberMobile :number="hours" description="Stunden" />
-            <span class="text-white ms:text-5xl text-3xl">:</span>
+            <span class="text-black ms:text-5xl text-2xl">:</span>
             <CountDownNumberMobile :number="minutes" description="Minuten" />
-            <span class="text-white ms:text-5xl text-3xl">:</span>
+            <span class="text-black ms:text-5xl text-2xl">:</span>
             <CountDownNumberMobile :number="seconds" description="Sekunden" />
           </span>
         </span>
       </div>
+      <img class="w-36 md:block hidden" src="/img/triangles_flip.svg" alt="">
+    </div>
+    <p class="w-full text-center text-xl md:text-2xl px-8 md:px-32 pt-12 pb-16">stattfindet ist schon da. Wir freuen uns Sie dann wieder Willkommen zu heissen.</p>
     </span>
   </div>
 </template>
 
 <script setup>
   useHead({
-    title: "Dorfet Neftenbach 2024",
+    title: "Dorfet Neftenbach",
     meta: [
       {
         name: "description",
         content:
-          "Die Dorfet Neftenbach geht in die nächste Runde. Vom 24. bis 26. Mai 2024 lassen wir die Feststimmung steigen!",
+          "Die Dorfet Neftenbach.",
       },
     ],
   });
@@ -82,7 +49,7 @@
   var minutes = ref("...");
   var seconds = ref("...");
   // set the date we're counting down to (24th of May 2024 at 18:00)
-  let countDownDate = new Date("May 24, 2024 18:00:00").getTime();
+  let countDownDate = new Date("May 24, 2027 18:00:00").getTime();
   setInterval(() => {
     let now = new Date().getTime();
     let distance = countDownDate - now;

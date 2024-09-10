@@ -15,9 +15,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#1C4654",
-        secondary: "#C2B49A",
-        accent: "#E53A5A",
+        primary: "#white",
+        secondary: "white",
+        accent: "white",
         white: "#FFFFFF",
       },
     },
