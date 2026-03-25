@@ -6,7 +6,6 @@ export default defineNuxtConfig({
         "@nuxtjs/tailwindcss",
         "nuxt-icon",
         "@nuxt/image",
-        "@aceforth/nuxt-optimized-images",
     ],
     ssr: true,
     tailwindcss: {
