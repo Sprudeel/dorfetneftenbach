@@ -25,16 +25,16 @@
         img="Michele"
       />
       <OKMember
-        name="Res Vögele"
+        name="Stefan Schaub"
         role="Logistik"
         mail="logistik(ät)dorfetneftenbach.ch"
-        img="Res"
+        img="Stefan"
       />
       <OKMember
-        name="Stefan Schaub"
+        name="Res Vögele"
         role="Logistik Stv."
         mail="logistik.stv(ät)dorfetneftenbach.ch"
-        img="Stefan"
+        img="Res"
       />
       <OKMember
         name="Philipp Roger"
@@ -43,10 +43,16 @@
         img="Philipp"
       />
       <OKMember
-        name="Suse Frei"
+        name="Felix Dammann"
         role="Werbung"
         mail="werbung(ät)dorfetneftenbach.ch"
-        img="Suse"
+        img="KeinBild"
+      />
+      <OKMember
+        name="Léonard Schafer"
+        role="IT"
+        mail="it(ät)dorfetneftenbach.ch"
+        img="KeinBild"
       />
     </div>
   </div>
