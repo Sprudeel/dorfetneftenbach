@@ -20,6 +20,12 @@ export default defineNuxtConfig({
             charset: "utf-8",
             viewport: "width=device-width, initial-scale=1",
         },
+        {
+          src: "https://umami.schafer.cloud/script.js",
+          "data-website-id": "5b8a68e1-f62e-42e0-97a2-ff3e1dfba3dd",
+          defer: true,
+          crossorigin: "anonymous",
+        },
     },
     nitro: {
         minify: true,
