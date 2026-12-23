@@ -31,6 +31,5 @@ jobs:
           username: ${{ secrets.PROD_FTP_USERNAME }}
           password: ${{ secrets.PROD_FTP_PASSWORD }}
           dangerous-clean-slate: "false"
-          log-level: "verbose"
           local-dir: "./.output/public/"
           server-dir: "./httpdocs/"
